@@ -1,0 +1,23 @@
+name: HACS validation
+
+# HACS can only check a public repository, so this job is skipped while the
+# repository is private. A skipped job is not a passed check. The check also
+# needs a published release that carries the card file.
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hacs:
+    name: HACS
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: hacs/action@d556e736723344f83838d08488c983a15381059a # 22.5.0
+        with:
+          category: plugin
