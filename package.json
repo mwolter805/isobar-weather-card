@@ -1,6 +1,6 @@
 {
   "name": "isobar-weather-card",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A calm, themeable weather card for Home Assistant dashboards.",
   "private": true,
   "license": "MIT",
@@ -8,7 +8,7 @@
   "scripts": {
     "build": "esbuild src/isobar-weather-card.ts --bundle --format=esm --target=es2021 --minify --legal-comments=eof --outfile=dist/isobar-weather-card.js",
     "build:demo": "esbuild dev/demo.ts --bundle --format=iife --target=es2021 --outfile=dist/demo.js",
-    "typecheck":"tsc --noEmit",
+    "typecheck": "tsc --noEmit",
     "lint": "eslint src test",
     "test": "vitest run",
     "check": "npm run typecheck && npm run lint && npm run test && npm run build"

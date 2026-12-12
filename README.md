@@ -17,7 +17,7 @@ The name is just a weather word: the card draws no isobars and no weather maps.
 
 Limits: English only, no history graphs.
 
-Tested on Home Assistant 2026.11.3 and 2026.12.2, on a Mac, an iPhone and Android tablets. Not tested: desktop Safari, and Home Assistant releases before 2026.11.
+Tested on Home Assistant 2026.11.3 and 2026.12.2, on a Mac (including Safari), an iPhone and Android tablets. Not tested: Home Assistant releases before 2026.11.
 
 ## Screenshots
 
@@ -37,14 +37,15 @@ When the station stops reporting, the card says so:
 
 ## Installation
 
-### HACS
+### Marketplace
 
-Isobar is not in the default HACS list yet, so add it as a custom repository:
+The Marketplace is what HACS became in Home Assistant 2026.11. Isobar is not in its default list yet, so add it by its link:
 
-1. In HACS, open the three-dot menu (top right) and choose **Custom repositories**.
-2. Enter `https://github.com/mwolter805/isobar-weather-card` as the repository and choose type **Dashboard**. Then choose **Add**.
-3. Find **Isobar Weather Card** in HACS and choose **Download**.
-4. Reload your browser.
+1. Go to **Settings → Marketplace**. You need to be an administrator.
+2. Choose **Add from link** (top right).
+3. Enter `https://github.com/mwolter805/isobar-weather-card` as the **GitHub link** and choose **Add**. If asked for a type, choose **Dashboard**.
+4. Open **Isobar Weather Card** and choose **Install**, then **Install** again in the dialog.
+5. Reload your browser.
 
 ### Manual
 
